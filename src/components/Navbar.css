@@ -1,0 +1,78 @@
+@font-face {
+  font-family: "syne";
+  src: url("/fonts/syne-font-family/Syne-Regular-BF642e31d3934f5.otf");
+}
+body,
+html {
+  font-family: "syne";
+}
+
+header {
+  color: #000000;
+  background-color: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  position: relative;
+}
+header .left .nav {
+  display: none;
+}
+header .left .nav.show {
+  display: flex;
+  top: 0;
+  position: absolute;
+  display: flex;
+  padding: 2rem 1rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4rem;
+  width: 95%;
+  gap: 3rem;
+  border-radius: 1rem;
+  background-color: antiquewhite;
+  z-index: 100;
+}
+header .left form {
+  display: none;
+}
+header .left .clickable {
+  display: none;
+}
+header .left .clickable.show {
+  display: flex;
+  position: absolute;
+  top: 55px;
+  right: 20px;
+  z-index: 9999;
+}
+
+@media (min-width: 768px) {
+  header {
+    width: 100%;
+  }
+  header .left {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  header .left .nav {
+    display: flex;
+    gap: 3rem;
+  }
+  header .left form {
+    display: flex;
+  }
+  header .left .nav2.show {
+    display: flex;
+    top: 0;
+  }
+  header .right {
+    display: none;
+  }
+  header .right #btn {
+    display: none;
+  }
+}/*# sourceMappingURL=Navbar.css.map */
